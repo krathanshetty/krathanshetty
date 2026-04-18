@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Krathan N Shetty  
 
-🔐 Aspiring Cybersecurity Analyst | 💻 Web Developer | 🛡️ Security Enthusiast  
+🔐 Cybersecurity Analyst | 💻 Web Developer | 🛡️ Security Enthusiast  
 
 ⚠️ Note: My previous GitHub account was **shettykrathan**.  
 Due to account access issues, I have created this new profile and am in the process of restoring and maintaining all my previous repositories here.
